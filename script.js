@@ -17,3 +17,21 @@ if (boutonEn) {
         window.location.href = "index-en.html";
     });
 }
+
+// Fermeture du dark pattern
+
+const offreVip = document.getElementById("offre-vip");
+const accepterOffre = document.getElementById("accepter-offre");
+const refuserOffre = document.getElementById("refuser-offre");
+
+if (accepterOffre) {
+    accepterOffre.addEventListener("click", function () {
+        offreVip.style.display = "none";
+    });
+}
+
+if (refuserOffre) {
+    refuserOffre.addEventListener("click", function () {
+        offreVip.style.display = "none";
+    });
+}
