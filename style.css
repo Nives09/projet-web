@@ -1,1 +1,238 @@
-/* La feuille de style unique de tout le site. */
+/* =========================
+   RÉINITIALISATION
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   STYLE GÉNÉRAL
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E9E2F2;
+    color: #2A1A3A;
+    min-height: 100vh;
+}
+
+h1,
+h2 {
+    font-family: "Snell Roundhand", cursive;
+}
+
+/* =========================
+   EN-TÊTE
+========================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 30px;
+
+    border-bottom: 2px solid #A78CC7;
+    background-color: #E9E2F2;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    .logo h1 {
+    font-size: 2rem;
+    font-family: "Snell Roundhand", cursive;
+}
+}
+
+.langues {
+    display: flex;
+    gap: 10px;
+}
+
+.langues button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background-color: #E9E2F2;
+    border: 1px solid #6E4B8B;
+    color: #2A1A3A;
+}
+
+.langue-active {
+    background-color: #6E4B8B;
+    color: #E9E2F2;
+    font-weight: bold;
+}
+
+
+/* =========================
+   MISE EN PAGE PRINCIPALE
+========================= */
+
+.page {
+    display: flex;
+    min-height: 80vh;
+}
+
+
+/* =========================
+   MENU LATÉRAL
+========================= */
+
+.menu {
+    width: 250px;
+
+    padding: 20px;
+
+    border-right: 2px solid #A78CC7;
+    background-color: #E9E2F2;
+}
+
+.menu h2 {
+    margin-bottom: 20px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 10px;
+}
+
+.menu a {
+    display: block;
+
+    padding: 12px;
+
+    text-decoration: none;
+    color: #2A1A3A;
+    border: 1px solid #A78CC7;
+    background-color: #E9E2F2;
+}
+
+.menu a:hover {
+    background-color: #A78CC7;
+}
+
+
+/* =========================
+   CONTENU PRINCIPAL
+========================= */
+
+.contenu {
+    flex: 1;
+    padding: 30px;
+}
+
+.introduction {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.introduction p {
+    font-size: 1.4rem;
+}
+
+
+/* =========================
+   SECTION VIDÉO
+========================= */
+
+.video-section {
+    margin-bottom: 50px;
+}
+
+.video-section h2 {
+    margin-bottom: 20px;
+}
+
+.video-container {
+    text-align: center;
+}
+
+.video-container video {
+    width: 100%;
+    max-width: 800px;
+
+    border: 2px solid #6E4B8B;
+}
+
+
+/* =========================
+   DARK PATTERN
+========================= */
+
+.dark-pattern {
+    text-align: center;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background-color: #2A1A3A;
+    color: #E9E2F2;
+}
+
+.dark-pattern h2 {
+    margin-bottom: 20px;
+
+    font-size: 2rem;
+}
+
+.dark-pattern p {
+    margin-bottom: 25px;
+
+    font-size: 1.2rem;
+}
+
+.btn-essai {
+    padding: 20px 40px;
+
+    border: none;
+    border-radius: 50px;
+
+    background-color: #6E4B8B;
+    color: #E9E2F2;
+    font-size: 1.3rem;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.btn-essai:hover {
+   background-color: #A78CC7;
+}
+
+.refus-offre {
+    margin-top: 25px;
+
+    color: #A78CC7;
+    text-decoration: underline;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   PIED DE PAGE
+========================= */
+
+.footer {
+    padding: 20px 30px;
+
+    border-top: 2px solid #A78CC7;
+    background-color: #E9E2F2;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
