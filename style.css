@@ -25,6 +25,13 @@ h2 {
     font-family: "Snell Roundhand", cursive;
 }
 
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
 /* =========================
    EN-TÊTE
 ========================= */
