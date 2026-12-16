@@ -266,7 +266,7 @@ img.logo,
 /* Taille et positionnement de la vidéo */
 .video-container video {
     width: 100%;
-    max-width: 200px;
+    max-width: 500px;
     height: auto;
 
     display: block;
