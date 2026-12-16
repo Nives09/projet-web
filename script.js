@@ -5,23 +5,38 @@
 // CHANGEMENT DE LANGUE
 // =========================
 
-// Récupérer les deux boutons
+// Récupérer les deux boutons de langue
 const boutonFr = document.getElementById("btn-fr");
 const boutonEn = document.getElementById("btn-en");
 
-// Bouton FR : ouvrir la version française
+// Récupérer le nom du fichier actuel dans l'URL (ex: "danses_academiques.html")
+const cheminActuel = window.location.pathname;
+const pageActuelle = cheminActuel.substring(cheminActuel.lastIndexOf("/") + 1) || "index.html";
+
+// Bouton FR : passer à la version française de la page courante
 if (boutonFr) {
     boutonFr.addEventListener("click", function () {
-        window.location.href = "index.html";
+        // Si le nom se termine par "-en.html", on retire "-en"
+        const pageFr = pageActuelle.endsWith("-en.html")
+            ? pageActuelle.replace("-en.html", ".html")
+            : pageActuelle;
+
+        window.location.href = pageFr;
     });
 }
 
-// Bouton EN : ouvrir la version anglaise
+// Bouton EN : passer à la version anglaise de la page courante
 if (boutonEn) {
     boutonEn.addEventListener("click", function () {
-        window.location.href = "index-en.html";
+        // Si le nom ne se termine pas par "-en.html", on ajoute "-en" avant ".html"
+        const pageEn = pageActuelle.endsWith("-en.html")
+            ? pageActuelle
+            : pageActuelle.replace(".html", "-en.html");
+
+        window.location.href = pageEn;
     });
 }
+
 
 
 // =========================
