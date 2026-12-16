@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Encodage UTF-8 pour les caractères accentués -->
+    <meta charset="UTF-8">
+    <!-- Adaptation de l'affichage aux écrans d'ordinateurs, tablettes et mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de l'onglet du navigateur -->
+    <title>Danses académiques — Trouve ta Danse</title>
+    <!-- Feuille de style principale du site -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barre supérieure avec le nom du site à gauche et le choix de langue à droite -->
+    <header class="barre-superieure">
+        <!-- Lien vers la page d'accueil -->
+        <a href="index.html" class="marque-site">
+            <span class="icone-musique" aria-hidden="true">♪</span>
+            <span class="nom-site">Trouve ta Danse</span>
+        </a>
+
+        <!-- Sélecteur de langue géré via JavaScript (sans onclick inline) -->
+        <div class="selecteur-langue" role="group" aria-label="Choix de la langue">
+            <button type="button" class="bouton-langue actif" data-lang="fr">FR</button>
+            <button type="button" class="bouton-langue" data-lang="en">EN</button>
+        </div>
+    </header>
+
+    <!-- Conteneur principal regroupant le menu latéral et le contenu de la page -->
+    <div class="disposition-page">
+
+        <!-- Menu de navigation latéral -->
+        <aside class="menu-lateral" aria-label="Menu principal">
+            <h2 class="titre-menu">Menu</h2>
+            <nav class="liste-navigation">
+                <a href="index.html" class="lien-menu">accueil</a>
+                <a href="danses_academiques.html" class="lien-menu actif" aria-current="page">danses académiques</a>
+                <a href="danses_urbaines.html" class="lien-menu">danses urbaines</a>
+                <a href="danses_de_couple.html" class="lien-menu">danses de couple</a>
+                <a href="quiz.html" class="lien-menu">quiz</a>
+            </nav>
+        </aside>
+
+        <!-- Zone centrale dédiée aux danses académiques -->
+        <main class="contenu-principal">
+            <h1 class="titre-page">Danses académiques</h1>
+
+            <!-- Grille accueillant les deux styles côte à côte -->
+            <div class="grille-styles">
+
+                <!-- Carte 1 : Danse classique -->
+                <article class="carte-danse" id="carte-classique">
+                    <h2 class="titre-style">Classique</h2>
+                    <p class="texte-style" id="texte-classique">
+                        Née dans les cours royales européennes puis structurée académiquement, la danse classique repose sur la posture, l'alignement, l'en dehors et la précision des positions. C'est une base idéale pour développer l'équilibre, la rigueur et la conscience du corps.
+                    </p>
+                    <figure class="bloc-media">
+                        <img src="images/classique.jpg" alt="Danseuse en tenue de danse classique" class="image-danse" id="image-classique">
+                    </figure>
+                    <div class="zone-audio">
+                        <audio controls class="lecteur-audio" id="audio-classique" preload="metadata">
+                            <source src="audio/classique.mp3" type="audio/mpeg">
+                            Votre navigateur ne prend pas en charge la lecture audio.
+                        </audio>
+                    </div>
+                </article>
+
+                <!-- Carte 2 : Danse contemporaine -->
+                <article class="carte-danse" id="carte-contemporain">
+                    <h2 class="titre-style">Contemporain</h2>
+                    <p class="texte-style" id="texte-contemporain">
+                         issue du XXe siècle en dialogue avec la danse moderne, la danse contemporaine explore le poids, la respiration, le sol et la liberté du mouvement. Elle invite les débutants à ressentir l'espace autrement, au-delà des codes stricts.
+                    </p>
+                    <figure class="bloc-media">
+                        <img src="images/contemporain.jpg" alt="Mouvement expressif de danse contemporaine" class="image-danse" id="image-contemporain">
+                    </figure>
+                    <div class="zone-audio">
+                        <audio controls class="lecteur-audio" id="audio-contemporain" preload="metadata">
+                            <source src="audio/contemporain.mp3" type="audio/mpeg">
+                            Votre navigateur ne prend pas en charge la lecture audio.
+                        </audio>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Pied de page avec les crédits et les sources -->
+    <footer class="pied-de-page">
+        <p class="credits">Création : Nives Felappi</p>
+        <p class="sources">Sources et médias : à compléter avec tes références et fichiers locaux.</p>
+    </footer>
+
+    <!-- Script principal du site chargé à la fin du document -->
+    <script src="script.js"></script>
+</body>
+</html>
