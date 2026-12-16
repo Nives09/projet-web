@@ -39,11 +39,24 @@
     <div class="page">
 
         <!-- Menu latéral -->
-        <aside class="menu">
+<aside class="menu">
 
-            <h2>Menu</h2>
+    <!-- Bouton pour ouvrir et fermer le menu -->
+    <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Réduire le menu"
+        aria-expanded="true"
+        aria-controls="menu-navigation">
+        ☰
+    </button>
 
-            <nav>
+    <!-- Titre du menu -->
+    <h2>Menu</h2>
+
+            <!-- Navigation principale du site -->
+            <nav id="menu-navigation">
                 <ul>
                     <li><a href="#">Accueil</a></li>
                     <li><a href="#">Danses académiques</a></li>
