@@ -77,10 +77,10 @@
             <!-- Titre principal de la page -->
             <h1>Danses urbaines</h1>
 
-            <!-- Grille regroupant les deux styles de la maquette -->
+                        <!-- Grille regroupant les deux styles de la maquette -->
             <div class="cartes-urbaines">
 
-                <!-- Bulle dédiée au Hip-Hop -->
+                <!-- Bulle dédiée au Hip-Hop avec son lecteur audio intégré -->
                 <article class="carte-urbaine" id="danse-hip-hop">
 
                     <!-- Titre du style -->
@@ -97,9 +97,15 @@
                         <img src="img/hip-hop.jpg" alt="Danseur réalisant un mouvement de hip-hop">
                     </div>
 
+                    <!-- Lecteur audio compris dans la bulle Hip-Hop -->
+                    <audio controls preload="metadata">
+                        <source src="audio/hip-hop.mp3" type="audio/mpeg">
+                        Votre navigateur ne supporte pas la lecture audio.
+                    </audio>
+
                 </article>
 
-                <!-- Bulle dédiée au Break dance -->
+                <!-- Bulle dédiée au Break dance avec son lecteur audio intégré -->
                 <article class="carte-urbaine" id="danse-breakdance">
 
                     <!-- Titre du style -->
@@ -116,21 +122,15 @@
                         <img src="img/breakdance.jpg" alt="Danseur exécutant une figure de break dance au sol">
                     </div>
 
+                    <!-- Lecteur audio compris dans la bulle Break dance -->
+                    <audio controls preload="metadata">
+                        <source src="audio/breakdance.mp3" type="audio/mpeg">
+                        Votre navigateur ne supporte pas la lecture audio.
+                    </audio>
+
                 </article>
 
             </div>
-
-            <!-- Lecteur audio associé aux danses urbaines -->
-            <div class="audio-urbain">
-                <audio controls preload="metadata">
-                    <source src="audio/urbaines.mp3" type="audio/mpeg">
-                    Votre navigateur ne supporte pas la lecture audio.
-                </audio>
-            </div>
-
-        </main>
-
-    </div>
 
     <!-- Pied de page identique aux autres pages -->
     <footer class="footer">
