@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation aux écrans mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Danses urbaines - TrouveTaDanse</title>
+
+    <!-- Lien vers la feuille de style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- En-tête du site identique aux autres pages -->
+    <header class="header">
+
+        <!-- Logo principal du site -->
+        <div class="logo">
+            <span class="logo-icone"></span>
+            <img src="img/logo.png" alt="Trouve ta danse" class="logo">
+        </div>
+
+        <!-- Sélecteur de langue -->
+        <div class="langues">
+            <button type="button" class="langue-active" id="btn-fr">FR</button>
+            <button type="button" id="btn-en">EN</button>
+        </div>
+
+    </header>
+
+    <!-- Conteneur principal -->
+    <div class="page">
+
+        <!-- Menu latéral rétractable -->
+        <aside class="menu">
+
+            <!-- Bouton pour ouvrir et fermer le menu -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Réduire le menu"
+                aria-expanded="true"
+                aria-controls="menu-navigation">
+                ☰
+            </button>
+
+            <!-- Titre du menu -->
+            <h2>Menu</h2>
+
+            <!-- Navigation principale reliée aux pages du site -->
+            <nav id="menu-navigation">
+                <ul>
+                    <!-- Lien vers la page d'accueil -->
+                    <li><a href="index.html">Accueil</a></li>
+                    <!-- Lien vers les danses académiques -->
+                    <li><a href="danses_academiques.html">Danses académiques</a></li>
+                    <!-- Page active dans le menu -->
+                    <li><a href="danses_urbaines.html" class="lien-actif" aria-current="page">Danses urbaines</a></li>
+                    <!-- Liens des autres pages à venir -->
+                    <li><a href="#">Danses de couple</a></li>
+                    <li><a href="#">Quiz</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Contenu principal de la page Danses urbaines -->
+        <main class="contenu">
+
+            <!-- Titre principal de la page -->
+            <h1>Danses urbaines</h1>
+
+            <!-- Grille regroupant les deux styles de la maquette -->
+            <div class="cartes-urbaines">
+
+                <!-- Bulle dédiée au Hip-Hop -->
+                <article class="carte-urbaine" id="danse-hip-hop">
+
+                    <!-- Titre du style -->
+                    <h2>Hip-Hop</h2>
+
+                    <!-- Texte descriptif pour débutants et curieux -->
+                    <p>
+                        Un style dynamique et expressif qui joue avec le groove,
+                        le rythme de la musique et l'énergie du mouvement.
+                    </p>
+
+                    <!-- Image illustrant le Hip-Hop -->
+                    <div class="media-urbaine">
+                        <img src="img/hip-hop.jpg" alt="Danseur réalisant un mouvement de hip-hop">
+                    </div>
+
+                </article>
+
+                <!-- Bulle dédiée au Break dance -->
+                <article class="carte-urbaine" id="danse-breakdance">
+
+                    <!-- Titre du style -->
+                    <h2>Break dance</h2>
+
+                    <!-- Texte descriptif pour débutants et curieux -->
+                    <p>
+                        Un style acrobatique et créatif qui mêle jeu de jambes,
+                        figures au sol, équilibres et freezes.
+                    </p>
+
+                    <!-- Image illustrant le Break dance -->
+                    <div class="media-urbaine">
+                        <img src="img/breakdance.jpg" alt="Danseur exécutant une figure de break dance au sol">
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Lecteur audio associé aux danses urbaines -->
+            <div class="audio-urbain">
+                <audio controls preload="metadata">
+                    <source src="audio/urbaines.mp3" type="audio/mpeg">
+                    Votre navigateur ne supporte pas la lecture audio.
+                </audio>
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Pied de page identique aux autres pages -->
+    <footer class="footer">
+
+        <p>Création : Nives Felappi</p>
+        <p>Sources et médias : à compléter</p>
+
+    </footer>
+
+    <!-- Script commun chargé de manière différée -->
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
