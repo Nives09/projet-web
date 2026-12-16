@@ -34,7 +34,7 @@
 
     </header>
 
-    <!-- Conteneur principal avec menu latéral et zone de contenu -->
+    <!-- Conteneur principal -->
     <div class="page">
 
         <!-- Menu latéral rétractable -->
@@ -54,11 +54,14 @@
             <!-- Titre du menu -->
             <h2>Menu</h2>
 
-            <!-- Navigation principale reliée aux pages du site -->
+            <!-- Navigation principale du site -->
             <nav id="menu-navigation">
                 <ul>
+                    <!-- Retour vers la page d'accueil -->
                     <li><a href="index.html">Accueil</a></li>
+                    <!-- Page active dans le menu -->
                     <li><a href="danses_academiques.html" class="lien-actif" aria-current="page">Danses académiques</a></li>
+                    <!-- Liens des autres pages à venir -->
                     <li><a href="#">Danses urbaines</a></li>
                     <li><a href="#">Danses de couple</a></li>
                     <li><a href="#">Quiz</a></li>
@@ -67,11 +70,75 @@
 
         </aside>
 
-        <!-- Zone principale qui accueillera les cartes Classique et Contemporain -->
+        <!-- Contenu principal de la page Danses académiques -->
         <main class="contenu">
 
             <!-- Titre principal de la page -->
             <h1>Danses académiques</h1>
+
+                    <!-- Contenu principal de la page Danses académiques -->
+        <main class="contenu">
+
+            <!-- Titre principal de la page -->
+            <h1>Danses académiques</h1>
+
+            <!-- Grille regroupant les deux styles de danse de la maquette -->
+            <div class="cartes-danses">
+
+                <!-- Carte dédiée à la danse classique -->
+                <article class="carte-danse" id="danse-classique">
+
+                    <!-- Titre du style -->
+                    <h2>Classique</h2>
+
+                    <!-- Texte descriptif pour débutants et curieux -->
+                    <p>
+                        Un style codifié, aérien et précis qui développe la posture,
+                        l'équilibre et la grâce du mouvement.
+                    </p>
+
+                    <!-- Emplacement réservé à l'image de danse classique -->
+                    <div class="media-danse">
+                        <img src="img/classique.jpg" alt="Danseuse en tenue de danse classique">
+                    </div>
+
+                    <!-- Lecteur audio associé à la danse classique -->
+                    <audio controls preload="metadata">
+                        <source src="audio/classique.mp3" type="audio/mpeg">
+                        Votre navigateur ne supporte pas la lecture audio.
+                    </audio>
+
+                </article>
+
+                <!-- Carte dédiée à la danse contemporaine -->
+                <article class="carte-danse" id="danse-contemporain">
+
+                    <!-- Titre du style -->
+                    <h2>Contemporain</h2>
+
+                    <!-- Texte descriptif pour débutants et curieux -->
+                    <p>
+                        Un style expressif et fluide qui joue avec la gravité, les sols
+                        et la liberté d'interprétation du corps.
+                    </p>
+
+                    <!-- Emplacement réservé à l'image de danse contemporaine -->
+                    <div class="media-danse">
+                        <img src="img/contemporain.jpg" alt="Danseur en mouvement de danse contemporaine">
+                    </div>
+
+                    <!-- Lecteur audio associé à la danse contemporaine -->
+                    <audio controls preload="metadata">
+                        <source src="audio/contemporain.mp3" type="audio/mpeg">
+                        Votre navigateur ne supporte pas la lecture audio.
+                    </audio>
+
+                </article>
+
+            </div>
+
+        </main>
+
 
         </main>
 
