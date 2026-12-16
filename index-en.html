@@ -1,110 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Character encoding -->
+    <!-- Encodage des caractères -->
     <meta charset="UTF-8">
 
-    <!-- Mobile responsiveness -->
+    <!-- Adaptation aux écrans mobiles -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Browser tab title -->
-    <title>FindYourDance</title>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>TrouveTaDanse</title>
 
-    <!-- Link to stylesheet -->
+    <!-- Lien vers la feuille de style -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Site header -->
+    <!-- En-tête du site -->
     <header class="header">
+
         <div class="logo">
             <span class="logo-icone"></span>
-            <h1>FindYourDance</h1>
+
+            <!-- Logo principal du site -->
+            <img src="img/logo.png" alt="Find your dance" class="logo">
         </div>
 
-        <!-- Language selector -->
-       <div class="langues">
+        <!-- Sélecteur de langue -->
+        <div class="langues">
             <button type="button" id="btn-fr">FR</button>
             <button type="button" class="langue-active" id="btn-en">EN</button>
         </div>
+
     </header>
 
-    <!-- Main container -->
+    <!-- Conteneur principal -->
     <div class="page">
 
-        <!-- Sidebar menu -->
+        <!-- Menu latéral -->
         <aside class="menu">
+
+            <!-- Bouton pour ouvrir et fermer le menu -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Collapse menu"
+                aria-expanded="true"
+                aria-controls="menu-navigation">
+                ☰
+            </button>
+
+            <!-- Titre du menu -->
             <h2>Menu</h2>
 
-            <nav>
+            <!-- Navigation principale du site -->
+            <nav id="menu-navigation">
                 <ul>
                     <li><a href="#">Home</a></li>
-                    <li><a href="#">Academic Dances</a></li>
-                    <li><a href="#">Urban Dances</a></li>
-                    <li><a href="#">Partner Dances</a></li>
+                    <li><a href="#">Classical Dance</a></li>
+                    <li><a href="#">Urban Dance</a></li>
+                    <li><a href="#">Partner Dance</a></li>
                     <li><a href="#">Quiz</a></li>
                 </ul>
             </nav>
+
         </aside>
 
-        <!-- Main content -->
+        <!-- Contenu principal -->
         <main class="contenu">
 
-            <!-- Introduction text -->
+            <!-- Texte d'introduction -->
             <section class="introduction">
                 <p>
-                    Find your dance: for beginners and curious people
-                    looking for the dance style that suits them best.
+                    Find your dance: for beginners or curious people
+                    looking for the dance style that suits them.
                 </p>
             </section>
 
-            <!-- Video section -->
+            <!-- Section de présentation vidéo -->
             <section class="video-section">
-                <h2>Presentation Video</h2>
 
+                <h2>Introduction Video</h2>
+
+                <!-- Conteneur de la vidéo -->
                 <div class="video-container">
 
-                    <!-- The real video will be added later -->
-                    <video controls>
-                        <source src="#" type="video/mp4">
-                        Your browser does not support video playback.
+                    <!-- Lecteur vidéo avec boutons de contrôle -->
+                    <video controls preload="metadata">
+
+                        <!-- Vidéo enregistrée dans le dossier vidéos -->
+                        <source src="vidéos/danse.mp4" type="video/mp4">
+
+                        <!-- Message si le navigateur ne peut pas lire la vidéo -->
+                        Your browser does not support this video.
+
                     </video>
 
                 </div>
+
             </section>
 
-           <!-- Dark pattern example -->
-<section class="dark-pattern" id="offre-vip">
+            <!-- Exemple de dark pattern -->
+            <section class="dark-pattern" id="offre-vip">
 
-    <h2>VIP Offer: Become a Dance Prodigy!</h2>
+                <h2>VIP Offer: Become a Dance Prodigy!</h2>
 
-    <p>
-        Enjoy unlimited access to our trial classes!
-    </p>
+                <p>
+                    Enjoy unlimited access to our trial classes!
+                </p>
 
-    <!-- Highlighted button -->
-    <button type="button" class="btn-essai" id="accepter-offre">
-        Yes, I want to reveal my hidden talent!
-    </button>
+                <!-- Bouton pour accepter l'offre -->
+                <button type="button" class="btn-essai" id="accepter-offre">
+                    Yes, I want to reveal my hidden talent!
+                </button>
 
-    <!-- Confirm shaming -->
-    <p class="refus-offre" id="refuser-offre">
-        No, I'd rather keep having two left feet.
-    </p>
+                <!-- Texte cliquable pour refuser l'offre -->
+                <p class="refus-offre" id="refuser-offre">
+                    No, I'd rather keep having two left feet.
+                </p>
 
-</section>
+            </section>
 
         </main>
 
     </div>
 
-    <!-- Footer -->
+    <!-- Pied de page -->
     <footer class="footer">
+
         <p>Created by: Nives Felappi</p>
+
         <p>Sources and media: to be completed</p>
+
     </footer>
 
+    <!-- Lien vers le fichier JavaScript -->
     <script src="script.js"></script>
 
 </body>

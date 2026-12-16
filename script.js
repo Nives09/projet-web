@@ -1,49 +1,58 @@
-// Le script de tout le site, chargé par chaque page avec defer.
-// Changement de langue
 
+// Le script de tout le site, chargé par chaque page avec defer.
+
+// =========================
+// CHANGEMENT DE LANGUE
+// =========================
+
+// Récupérer les deux boutons
 const boutonFr = document.getElementById("btn-fr");
 const boutonEn = document.getElementById("btn-en");
 
-// Si le bouton FR existe
+// Bouton FR : ouvrir la version française
 if (boutonFr) {
     boutonFr.addEventListener("click", function () {
         window.location.href = "index.html";
     });
 }
 
-// Si le bouton EN existe
+// Bouton EN : ouvrir la version anglaise
 if (boutonEn) {
     boutonEn.addEventListener("click", function () {
         window.location.href = "index-en.html";
     });
 }
 
-// Fermeture du dark pattern
+
+// =========================
+// FERMETURE DU DARK PATTERN
+// =========================
 
 const offreVip = document.getElementById("offre-vip");
 const accepterOffre = document.getElementById("accepter-offre");
 const refuserOffre = document.getElementById("refuser-offre");
 
-if (accepterOffre) {
+// Fermer la fenêtre si l'utilisateur accepte
+if (accepterOffre && offreVip) {
     accepterOffre.addEventListener("click", function () {
         offreVip.style.display = "none";
     });
 }
 
-if (refuserOffre) {
+// Fermer la fenêtre si l'utilisateur refuse
+if (refuserOffre && offreVip) {
     refuserOffre.addEventListener("click", function () {
         offreVip.style.display = "none";
     });
 }
 
-/* =========================
-   MENU LATÉRAL RÉTRACTABLE
-========================= */
 
-// Récupérer le bouton du menu
+// =========================
+// MENU LATÉRAL RÉTRACTABLE
+// =========================
+
+// Récupérer le bouton et le menu
 const boutonMenu = document.getElementById("menu-toggle");
-
-// Récupérer le menu latéral
 const menu = document.querySelector(".menu");
 
 // Vérifier que les éléments existent
@@ -66,7 +75,5 @@ if (boutonMenu && menu) {
             "aria-label",
             menuReduit ? "Ouvrir le menu" : "Réduire le menu"
         );
-
     });
-
 }
