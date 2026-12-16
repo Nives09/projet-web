@@ -42,7 +42,194 @@ h2 {
     align-items: center;
 
     padding: 20px 30px;
+<!DOCTYPE html>
+<html lang="fr">
 
+<head>
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation aux écrans mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre de l'onglet -->
+    <title>TrouveTaDanse - Accueil</title>
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =========================
+         EN-TÊTE
+    ========================= -->
+
+    <header class="header">
+
+        <!-- Logo du site -->
+        <div class="logo">
+            <span class="logo-icone" aria-hidden="true">♫</span>
+            <h1>TrouveTaDanse</h1>
+        </div>
+
+        <!-- Sélecteur de langue -->
+        <div class="langues">
+            <button type="button" class="langue-active" id="btn-fr">
+                FR
+            </button>
+
+            <button type="button" id="btn-en">
+                EN
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         CONTENEUR PRINCIPAL
+    ========================= -->
+
+    <div class="page">
+
+        <!-- MENU LATÉRAL -->
+        <aside class="menu">
+
+            <h2>Menu</h2>
+
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li>
+                        <a href="index.html" class="menu-actif" aria-current="page">
+                            Accueil
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="danses-academiques.html">
+                            Danses académiques
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="danses-urbaines.html">
+                            Danses urbaines
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="danses-couple.html">
+                            Danses de couple
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="quiz.html">
+                            Quiz
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </aside>
+
+
+        <!-- =========================
+             CONTENU PRINCIPAL
+        ========================= -->
+
+        <main class="contenu">
+
+            <!-- INTRODUCTION -->
+            <section class="introduction">
+
+                <p>
+                    Trouve ta danse : pour les débutants ou les curieux
+                    qui cherchent le style de danse qui leur correspond.
+                </p>
+
+            </section>
+
+
+            <!-- VIDÉO DE PRÉSENTATION -->
+            <section class="video-section">
+
+                <h2>Découvre l'univers de la danse</h2>
+
+                <div class="video-container">
+
+                    <!-- Vidéo provisoire à remplacer plus tard -->
+                    <video controls preload="metadata">
+                        <source src="videos/presentation.mp4" type="video/mp4">
+
+                        Votre navigateur ne prend pas en charge
+                        la lecture de vidéos.
+                    </video>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 OFFRE VIP
+            ========================= -->
+
+            <section class="dark-pattern" id="offre-vip">
+
+                <h2>
+                    Offre VIP : deviens un prodige de la danse !
+                </h2>
+
+                <p>
+                    Profite d'un accès illimité à nos cours d'essai !
+                </p>
+
+                <!-- Bouton principal -->
+                <button
+                    type="button"
+                    class="btn-essai"
+                    id="accepter-offre">
+
+                    Oui, je veux révéler mon talent caché !
+
+                </button>
+
+                <!-- Bouton secondaire -->
+                <button
+                    type="button"
+                    class="refus-offre"
+                    id="refuser-offre">
+
+                    Non, je préfère continuer à avoir deux pieds gauches.
+
+                </button>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- =========================
+         PIED DE PAGE
+    ========================= -->
+
+    <footer class="footer">
+
+        <p>Création : Nives Felappi</p>
+
+        <p>Sources et médias : à compléter</p>
+
+    </footer>
+
+</body>
+</html>
     border-bottom: 2px solid #A78CC7;
     background-color: #E9E2F2;
 }

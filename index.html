@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <!-- Encodage des caractères -->
     <meta charset="UTF-8">
@@ -18,6 +19,7 @@
 
     <!-- En-tête du site -->
     <header class="header">
+
         <div class="logo">
             <span class="logo-icone"></span>
             <h1>TrouveTaDanse</h1>
@@ -25,9 +27,10 @@
 
         <!-- Sélecteur de langue -->
         <div class="langues">
-          <button type="button" class="langue-active" id="btn-fr">FR</button>
-          <button type="button" id="btn-en">EN</button>
+            <button type="button" class="langue-active" id="btn-fr">FR</button>
+            <button type="button" id="btn-en">EN</button>
         </div>
+
     </header>
 
     <!-- Conteneur principal -->
@@ -35,6 +38,7 @@
 
         <!-- Menu latéral -->
         <aside class="menu">
+
             <h2>Menu</h2>
 
             <nav>
@@ -46,6 +50,7 @@
                     <li><a href="#">Quiz</a></li>
                 </ul>
             </nav>
+
         </aside>
 
         <!-- Contenu principal -->
@@ -53,44 +58,56 @@
 
             <!-- Texte d'introduction -->
             <section class="introduction">
+
                 <p>
                     Trouve ta danse : pour les débutants ou les curieux
                     qui cherchent le style de danse qui leur correspond.
                 </p>
+
             </section>
 
-            <!-- Zone vidéo -->
+            <!-- Section de présentation vidéo -->
             <section class="video-section">
+
                 <h2>Vidéo de présentation</h2>
 
+                <!-- Conteneur de la vidéo -->
                 <div class="video-container">
 
-                    <!-- La vraie vidéo sera ajoutée plus tard -->
-                    <video controls>
-                        <source src="#" type="video/mp4">
-                        Votre navigateur ne supporte pas la vidéo.
+                    <!-- Lecteur vidéo avec boutons de contrôle -->
+                    <video controls preload="metadata">
+
+                        <source src="vidéos/danse.mp4" type="video/mp4">
+
+                        <!-- Message si le navigateur ne peut pas lire la vidéo -->
+                        Votre navigateur ne supporte pas cette vidéo.
+
                     </video>
 
                 </div>
+
             </section>
 
             <!-- Exemple de dark pattern -->
-<section class="dark-pattern" id="offre-vip">
+            <section class="dark-pattern" id="offre-vip">
 
-    <h2>Offre VIP : devient un prodige de la danse !</h2>
+                <h2>Offre VIP : deviens un prodige de la danse !</h2>
 
-    <p>
-        Profite d'un accès illimité à nos cours d'essai !
-    </p>
-        <button type="button" class="btn-essai" id="accepter-offre">
-    Oui, je veux révéler mon talent caché !
-</button>
+                <p>
+                    Profite d'un accès illimité à nos cours d'essai !
+                </p>
 
-    <p class="refus-offre" id="refuser-offre">
-    Non, je préfère continuer à avoir deux pieds gauches.
-</p>
+                <!-- Bouton pour accepter l'offre -->
+                <button type="button" class="btn-essai" id="accepter-offre">
+                    Oui, je veux révéler mon talent caché !
+                </button>
 
-</section>
+                <!-- Texte cliquable pour refuser l'offre -->
+                <p class="refus-offre" id="refuser-offre">
+                    Non, je préfère continuer à avoir deux pieds gauches.
+                </p>
+
+            </section>
 
         </main>
 
@@ -98,10 +115,13 @@
 
     <!-- Pied de page -->
     <footer class="footer">
+
         <p>Création : Nives Felappi</p>
         <p>Sources et médias : à compléter</p>
+
     </footer>
 
+    <!-- Lien vers le fichier JavaScript -->
     <script src="script.js"></script>
 
 </body>
