@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation aux écrans mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre de la page -->
+    <title>Danses académiques | TrouveTaDanse</title>
+
+    <!-- Liaison avec le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Liaison avec le fichier JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- EN-TÊTE DU SITE -->
+    <header class="header">
+
+        <!-- Logo et nom du site -->
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Logo TrouveTaDanse">
+            <span>TrouveTaDanse</span>
+        </a>
+
+        <!-- Choix de la langue -->
+        <nav class="language" aria-label="Choix de la langue">
+            <a href="danses_academiques.html" class="active">FR</a>
+            <a href="danses_academiques-en.html">EN</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENU PRINCIPAL -->
+    <div class="page-layout">
+
+        <!-- MENU LATÉRAL -->
+        <aside class="sidebar">
+
+            <h2>Menu</h2>
+
+            <nav class="main-nav" aria-label="Navigation principale">
+
+                <a href="index.html">Accueil</a>
+
+                <a href="danses_academiques.html" class="active">
+                    Danses académiques
+                </a>
+
+                <a href="danses_urbaines.html">
+                    Danses urbaines
+                </a>
+
+                <a href="danses_de_couple.html">
+                    Danses de couple
+                </a>
+
+                <a href="quiz.html">Quiz</a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- SECTION DES DANSES ACADÉMIQUES -->
+        <main class="main-content">
+
+            <h1>Danses académiques</h1>
+
+            <!-- Présentation des deux styles de danse -->
+            <section class="dance-cards">
+
+                <!-- CARTE DANSE CLASSIQUE -->
+                <article class="dance-card">
+
+                    <h2>Classique</h2>
+
+                    <p>
+                        Découvrez la danse classique, un art qui allie
+                        élégance, précision et maîtrise du mouvement.
+                    </p>
+
+                    <!-- Image de danse classique -->
+                    <img
+                        src="images/danse-classique.jpg"
+                        alt="Danseuse de ballet classique"
+                        class="dance-image"
+                    >
+
+                    <!-- Lecteur audio -->
+                    <div class="audio-player">
+
+                        <audio controls>
+                            <source
+                                src="audio/danse-classique.mp3"
+                                type="audio/mpeg"
+                            >
+                            Votre navigateur ne prend pas en charge
+                            la lecture audio.
+                        </audio>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARTE DANSE CONTEMPORAINE -->
+                <article class="dance-card">
+
+                    <h2>Contemporain</h2>
+
+                    <p>
+                        Explorez la danse contemporaine, une forme
+                        d'expression libre qui joue avec l'espace,
+                        les émotions et les mouvements.
+                    </p>
+
+                    <!-- Image de danse contemporaine -->
+                    <img
+                        src="images/danse-contemporaine.jpg"
+                        alt="Danse contemporaine"
+                        class="dance-image"
+                    >
+
+                    <!-- Lecteur audio -->
+                    <div class="audio-player">
+
+                        <audio controls>
+                            <source
+                                src="audio/danse-contemporaine.mp3"
+                                type="audio/mpeg"
+                            >
+                            Votre navigateur ne prend pas en charge
+                            la lecture audio.
+                        </audio>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+
+        <p>Création : Nives Felappi</p>
+
+        <p>
+            Sources et médias :
+            <a href="#sources">Consulter les sources</a>
+        </p>
+
+        <!-- Emplacement des références -->
+        <div id="sources" class="sources">
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
