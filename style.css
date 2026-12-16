@@ -438,3 +438,11 @@ h2 {
 .footer p {
     margin-bottom: 10px;
 }
+
+/* Réduire la taille du logo */
+img.logo {
+    width: 300px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
