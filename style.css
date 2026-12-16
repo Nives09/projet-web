@@ -32,6 +32,8 @@ h1 {
 h2 {
     font-size: 2.5rem;
 }
+
+
 /* =========================
    EN-TÊTE
 ========================= */
@@ -42,197 +44,17 @@ h2 {
     align-items: center;
 
     padding: 20px 30px;
-<!DOCTYPE html>
-<html lang="fr">
 
-<head>
-    <!-- Encodage des caractères -->
-    <meta charset="UTF-8">
-
-    <!-- Adaptation aux écrans mobiles -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Titre de l'onglet -->
-    <title>TrouveTaDanse - Accueil</title>
-
-    <!-- Feuille de style -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- JavaScript -->
-    <script src="script.js" defer></script>
-</head>
-
-<body>
-
-    <!-- =========================
-         EN-TÊTE
-    ========================= -->
-
-    <header class="header">
-
-        <!-- Logo du site -->
-        <div class="logo">
-            <span class="logo-icone" aria-hidden="true">♫</span>
-            <h1>TrouveTaDanse</h1>
-        </div>
-
-        <!-- Sélecteur de langue -->
-        <div class="langues">
-            <button type="button" class="langue-active" id="btn-fr">
-                FR
-            </button>
-
-            <button type="button" id="btn-en">
-                EN
-            </button>
-        </div>
-
-    </header>
-
-
-    <!-- =========================
-         CONTENEUR PRINCIPAL
-    ========================= -->
-
-    <div class="page">
-
-        <!-- MENU LATÉRAL -->
-        <aside class="menu">
-
-            <h2>Menu</h2>
-
-            <nav aria-label="Navigation principale">
-                <ul>
-                    <li>
-                        <a href="index.html" class="menu-actif" aria-current="page">
-                            Accueil
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="danses-academiques.html">
-                            Danses académiques
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="danses-urbaines.html">
-                            Danses urbaines
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="danses-couple.html">
-                            Danses de couple
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="quiz.html">
-                            Quiz
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-
-        </aside>
-
-
-        <!-- =========================
-             CONTENU PRINCIPAL
-        ========================= -->
-
-        <main class="contenu">
-
-            <!-- INTRODUCTION -->
-            <section class="introduction">
-
-                <p>
-                    Trouve ta danse : pour les débutants ou les curieux
-                    qui cherchent le style de danse qui leur correspond.
-                </p>
-
-            </section>
-
-
-            <!-- VIDÉO DE PRÉSENTATION -->
-            <section class="video-section">
-
-                <h2>Découvre l'univers de la danse</h2>
-
-                <div class="video-container">
-
-                    <!-- Vidéo provisoire à remplacer plus tard -->
-                    <video controls preload="metadata">
-                        <source src="videos/presentation.mp4" type="video/mp4">
-
-                        Votre navigateur ne prend pas en charge
-                        la lecture de vidéos.
-                    </video>
-
-                </div>
-
-            </section>
-
-
-            <!-- =========================
-                 OFFRE VIP
-            ========================= -->
-
-            <section class="dark-pattern" id="offre-vip">
-
-                <h2>
-                    Offre VIP : deviens un prodige de la danse !
-                </h2>
-
-                <p>
-                    Profite d'un accès illimité à nos cours d'essai !
-                </p>
-
-                <!-- Bouton principal -->
-                <button
-                    type="button"
-                    class="btn-essai"
-                    id="accepter-offre">
-
-                    Oui, je veux révéler mon talent caché !
-
-                </button>
-
-                <!-- Bouton secondaire -->
-                <button
-                    type="button"
-                    class="refus-offre"
-                    id="refuser-offre">
-
-                    Non, je préfère continuer à avoir deux pieds gauches.
-
-                </button>
-
-            </section>
-
-        </main>
-
-    </div>
-
-
-    <!-- =========================
-         PIED DE PAGE
-    ========================= -->
-
-    <footer class="footer">
-
-        <p>Création : Nives Felappi</p>
-
-        <p>Sources et médias : à compléter</p>
-
-    </footer>
-
-</body>
-</html>
+    /* Séparation violette sous l'en-tête */
     border-bottom: 2px solid #A78CC7;
+
     background-color: #E9E2F2;
 }
+
+
+/* =========================
+   LOGO
+========================= */
 
 .logo {
     display: flex;
@@ -240,12 +62,26 @@ h2 {
     gap: 10px;
 }
 
+/* Titre du logo */
 .logo h1 {
-    .logo h1 {
     font-size: 2rem;
     font-family: "Snell Roundhand", cursive;
 }
+
+/* Taille du logo en image */
+img.logo,
+.logo img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
 }
+
+
+/* =========================
+   SÉLECTEUR DE LANGUE
+========================= */
 
 .langues {
     display: flex;
@@ -255,12 +91,14 @@ h2 {
 .langues button {
     padding: 8px 15px;
     cursor: pointer;
+
     background-color: #E9E2F2;
     border: 1px solid #6E4B8B;
     color: #2A1A3A;
 }
 
-.langue-active {
+/* Langue actuellement sélectionnée */
+.langues button.langue-active {
     background-color: #6E4B8B;
     color: #E9E2F2;
     font-weight: bold;
@@ -283,6 +121,7 @@ h2 {
 
 .menu {
     width: 250px;
+    flex-shrink: 0;
 
     padding: 20px;
 
@@ -309,10 +148,12 @@ h2 {
 
     text-decoration: none;
     color: #2A1A3A;
+
     border: 1px solid #A78CC7;
     background-color: #E9E2F2;
 }
 
+/* Effet au passage de la souris */
 .menu a:hover {
     background-color: #A78CC7;
 }
@@ -324,8 +165,14 @@ h2 {
 
 .contenu {
     flex: 1;
+    min-width: 0;
     padding: 30px;
 }
+
+
+/* =========================
+   INTRODUCTION
+========================= */
 
 .introduction {
     text-align: center;
@@ -353,19 +200,16 @@ h2 {
     text-align: center;
 }
 
-.video-container video {
-    width: 100%;
-    max-width: 800px;
-
-    border: 2px solid #6E4B8B;
-}
-/* Réduire la taille de la vidéo */
+/* Taille et positionnement de la vidéo */
 .video-container video {
     width: 100%;
     max-width: 200px;
     height: auto;
+
     display: block;
     margin: 0 auto;
+
+    border: 2px solid #6E4B8B;
 }
 
 
@@ -377,7 +221,6 @@ h2 {
     text-align: center;
 
     padding: 40px;
-
     border-radius: 20px;
 
     background-color: #2A1A3A;
@@ -386,15 +229,18 @@ h2 {
 
 .dark-pattern h2 {
     margin-bottom: 20px;
-
     font-size: 2rem;
 }
 
 .dark-pattern p {
     margin-bottom: 25px;
-
     font-size: 1.2rem;
 }
+
+
+/* =========================
+   BOUTON PRINCIPAL
+========================= */
 
 .btn-essai {
     padding: 20px 40px;
@@ -404,15 +250,22 @@ h2 {
 
     background-color: #6E4B8B;
     color: #E9E2F2;
+
     font-size: 1.3rem;
     font-weight: bold;
 
     cursor: pointer;
 }
 
+/* Effet au passage de la souris */
 .btn-essai:hover {
-   background-color: #A78CC7;
+    background-color: #A78CC7;
 }
+
+
+/* =========================
+   BOUTON DE REFUS
+========================= */
 
 .refus-offre {
     margin-top: 25px;
@@ -437,12 +290,4 @@ h2 {
 
 .footer p {
     margin-bottom: 10px;
-}
-
-/* Réduire la taille du logo */
-img.logo {
-    width: 300px;
-    height: auto;
-    display: block;
-    object-fit: contain;
 }
