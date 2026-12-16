@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive mobile layout -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in browser tab -->
+    <title>Academic Dances - TrouveTaDanse</title>
+
+    <!-- Link to shared stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Site header matching the English homepage -->
+    <header class="header">
+
+        <!-- Main site logo -->
+        <div class="logo">
+            <span class="logo-icone"></span>
+            <img src="img/logo.png" alt="Find your dance" class="logo">
+        </div>
+
+        <!-- Language switcher with EN highlighted -->
+        <div class="langues">
+            <button type="button" id="btn-fr">FR</button>
+            <button type="button" class="langue-active" id="btn-en">EN</button>
+        </div>
+
+    </header>
+
+    <!-- Main page container -->
+    <div class="page">
+
+        <!-- Collapsible side menu -->
+        <aside class="menu">
+
+            <!-- Button to open and close the menu -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Collapse menu"
+                aria-expanded="true"
+                aria-controls="menu-navigation">
+                ☰
+            </button>
+
+            <!-- Menu heading -->
+            <h2>Menu</h2>
+
+            <!-- Main site navigation in English -->
+            <nav id="menu-navigation">
+                <ul>
+                    <!-- Link back to English homepage -->
+                    <li><a href="index-en.html">Home</a></li>
+                    <!-- Active page in the menu -->
+                    <li><a href="danses_academiques-en.html" class="lien-actif" aria-current="page">Academic dances</a></li>
+                    <!-- Upcoming pages -->
+                    <li><a href="#">Urban dances</a></li>
+                    <li><a href="#">Partner dances</a></li>
+                    <li><a href="#">Quiz</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Main content for Academic Dances -->
+        <main class="contenu">
+
+            <!-- Main page heading -->
+            <h1>Academic dances</h1>
+
+            <!-- Grid holding the two dance style cards -->
+            <div class="cartes-danses">
+
+                <!-- Card dedicated to Ballet -->
+                <article class="carte-danse" id="danse-classique">
+
+                    <!-- Style heading -->
+                    <h2>Ballet</h2>
+
+                    <!-- Introductory description for beginners and curious readers -->
+                    <p>
+                        A structured, airy, and precise style that builds posture,
+                        balance, and graceful movement.
+                    </p>
+
+                    <!-- Image illustrating ballet -->
+                    <div class="media-danse">
+                        <img src="img/classique.jpg" alt="Dancer in classical ballet attire">
+                    </div>
+
+                    <!-- Audio player for ballet -->
+                    <audio controls preload="metadata">
+                        <source src="audio/classique.mp3" type="audio/mpeg">
+                        Your browser does not support audio playback.
+                    </audio>
+
+                </article>
+
+                <!-- Card dedicated to Contemporary dance -->
+                <article class="carte-danse" id="danse-contemporain">
+
+                    <!-- Style heading -->
+                    <h2>Contemporary</h2>
+
+                    <!-- Introductory description for beginners and curious readers -->
+                    <p>
+                        An expressive and fluid style that plays with gravity, floor work,
+                        and freedom of bodily interpretation.
+                    </p>
+
+                    <!-- Image illustrating contemporary dance -->
+                    <div class="media-danse">
+                        <img src="img/contemporain.jpg" alt="Dancer performing a contemporary movement">
+                    </div>
+
+                    <!-- Audio player for contemporary dance -->
+                    <audio controls preload="metadata">
+                        <source src="audio/contemporain.mp3" type="audio/mpeg">
+                        Your browser does not support audio playback.
+                    </audio>
+
+                </article>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Footer matching the English layout -->
+    <footer class="footer">
+
+        <p>Created by: Nives Felappi</p>
+        <p>Sources and media: to be completed</p>
+
+    </footer>
+
+    <!-- Shared script loaded with defer -->
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
