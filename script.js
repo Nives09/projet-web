@@ -35,3 +35,38 @@ if (refuserOffre) {
         offreVip.style.display = "none";
     });
 }
+
+/* =========================
+   MENU LATÉRAL RÉTRACTABLE
+========================= */
+
+// Récupérer le bouton du menu
+const boutonMenu = document.getElementById("menu-toggle");
+
+// Récupérer le menu latéral
+const menu = document.querySelector(".menu");
+
+// Vérifier que les éléments existent
+if (boutonMenu && menu) {
+
+    // Détecter un clic sur le bouton
+    boutonMenu.addEventListener("click", function () {
+
+        // Ajouter ou retirer la classe "reduit"
+        menu.classList.toggle("reduit");
+
+        // Vérifier si le menu est réduit
+        const menuReduit = menu.classList.contains("reduit");
+
+        // Mettre à jour les informations du bouton
+        boutonMenu.setAttribute("aria-expanded", String(!menuReduit));
+
+        // Adapter la description du bouton
+        boutonMenu.setAttribute(
+            "aria-label",
+            menuReduit ? "Ouvrir le menu" : "Réduire le menu"
+        );
+
+    });
+
+}
