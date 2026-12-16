@@ -359,6 +359,14 @@ h2 {
 
     border: 2px solid #6E4B8B;
 }
+/* Réduire la taille de la vidéo */
+.video-container video {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
 
 
 /* =========================
