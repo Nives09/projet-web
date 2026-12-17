@@ -111,6 +111,9 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
     }
 
+    // Détecte la langue de la page à partir de l'attribut lang sur <html> ("en" ou "fr" par défaut)
+    const langueActive = document.documentElement.lang === "en" ? "en" : "fr";
+
     // Objet qui enregistre la réponse choisie pour chaque question (1, 2, 3)
     const reponsesChoisies = {
         1: null,
@@ -118,21 +121,56 @@ document.addEventListener("DOMContentLoaded", () => {
         3: null
     };
 
-    // Descriptions des styles recommandés selon le profil dominant
-    const recommandations = {
-        academique: {
-            titre: "Danses académiques (Classique / Contemporain)",
-            texte: "Tu sembles apprécier la précision, l'expression artistique et le travail du mouvement en profondeur. Découvre la page Danses académiques pour explorer le classique et le contemporain."
+    // Textes d'interface et recommandations traduits en français et en anglais
+    const textesQuiz = {
+        fr: {
+            messageIncomplet:
+                "Merci de répondre aux 3 questions avant de voir ton style recommandé.",
+            prefixeResultat: "Style recommandé : ",
+            recommandations: {
+                academique: {
+                    titre: "Danses académiques (Classique / Contemporain)",
+                    texte:
+                        "Tu sembles apprécier la précision, l'expression artistique et le travail du mouvement en profondeur. Découvre la page Danses académiques pour explorer le classique et le contemporain."
+                },
+                urbaine: {
+                    titre: "Danses urbaines (Hip-Hop / Break dance)",
+                    texte:
+                        "Tu recherches l'énergie, le rythme marqué et la liberté d'expression sur la musique. Découvre la page Danses urbaines pour en savoir plus sur le hip-hop et le break dance."
+                },
+                couple: {
+                    titre: "Danses de couples (Salsa / Tango)",
+                    texte:
+                        "Tu aimes le partage, la musicalité et l'échange avec un partenaire. Découvre la page Danses de couples pour explorer la salsa et le tango."
+                }
+            }
         },
-        urbaine: {
-            titre: "Danses urbaines (Hip-Hop / Break dance)",
-            texte: "Tu recherches l'énergie, le rythme marqué et la liberté d'expression sur la musique. Découvre la page Danses urbaines pour en savoir plus sur le hip-hop et le break dance."
-        },
-        couple: {
-            titre: "Danses de couples (Salsa / Tango)",
-            texte: "Tu aimes le partage, la musicalité et l'échange avec un partenaire. Découvre la page Danses de couples pour explorer la salsa et le tango."
+        en: {
+            messageIncomplet:
+                "Please answer all 3 questions before viewing your recommended style.",
+            prefixeResultat: "Recommended style: ",
+            recommandations: {
+                academique: {
+                    titre: "Academic dances (Ballet / Contemporary)",
+                    texte:
+                        "You seem to appreciate precision, artistic expression, and deep movement work. Visit the Academic dances page to explore ballet and contemporary dance."
+                },
+                urbaine: {
+                    titre: "Urban dances (Hip-Hop / Breakdance)",
+                    texte:
+                        "You are looking for energy, strong rhythm, and freedom of expression on the music. Visit the Urban dances page to learn more about hip-hop and breakdance."
+                },
+                couple: {
+                    titre: "Partner dances (Salsa / Tango)",
+                    texte:
+                        "You enjoy sharing, musicality, and connecting with a partner. Visit the Partner dances page to explore salsa and tango."
+                }
+            }
         }
     };
+
+    // Sélectionne automatiquement le bon dictionnaire de textes selon la langue
+    const traductions = textesQuiz[langueActive];
 
     // Gestion du clic sur une proposition : sélectionne visuellement et enregistre le choix
     boutonsOption.forEach((bouton) => {
@@ -152,7 +190,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Gestion du clic sur "Voir mon style recommandé"
+    // Gestion du clic sur "Voir mon style recommandé" / "See my recommended style"
     boutonResultat.addEventListener("click", () => {
         // Vérifie que les 3 questions ont bien reçu une réponse
         const questionsNonRemplies = Object.keys(reponsesChoisies).filter(
@@ -160,8 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
         );
 
         if (questionsNonRemplies.length > 0) {
-            zoneResultat.innerHTML =
-                "<p>Merci de répondre aux 3 questions avant de voir ton style recommandé.</p>";
+            zoneResultat.innerHTML = `<p>${traductions.messageIncomplet}</p>`;
             return;
         }
 
@@ -187,10 +224,10 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
-        // Affiche le style recommandé dans la zone dédiée
-        const resultat = recommandations[styleGagnant];
+        // Affiche le style recommandé dans la langue active
+        const resultat = traductions.recommandations[styleGagnant];
         zoneResultat.innerHTML = `
-            <h2>Style recommandé : ${resultat.titre}</h2>
+            <h2>${traductions.prefixeResultat}${resultat.titre}</h2>
             <p>${resultat.texte}</p>
         `;
     });
