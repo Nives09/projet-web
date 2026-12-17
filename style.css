@@ -83,25 +83,68 @@ img.logo,
    SÉLECTEUR DE LANGUE
 ========================= */
 
+/* =========================
+   SÉLECTEUR DE LANGUE
+========================= */
+
+/* Conteneur des boutons FR et EN */
 .langues {
     display: flex;
-    gap: 10px;
+    gap: 8px;
+    padding: 5px;
+
+    background-color: #D7C8EC;
+    border: 1px solid #A78CC7;
+    border-radius: 50px;
 }
 
+/* Apparence générale des boutons */
 .langues button {
-    padding: 8px 15px;
+    padding: 10px 20px;
+
+    background-color: transparent;
+    border: none;
+    border-radius: 50px;
+
+    color: #6E4B8B;
+    font-family: "Georgia", sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+
     cursor: pointer;
 
-    background-color: #E9E2F2;
-    border: 1px solid #6E4B8B;
-    color: #2A1A3A;
+    /* Animation douce */
+    transition: all 0.3s ease;
 }
 
 /* Langue actuellement sélectionnée */
 .langues button.langue-active {
     background-color: #6E4B8B;
-    color: #E9E2F2;
-    font-weight: bold;
+    color: #FFFFFF;
+
+    /* Ombre élégante */
+    box-shadow: 0 3px 10px rgba(42, 26, 58, 0.25);
+}
+
+/* Effet lorsque la souris passe sur un bouton */
+.langues button:hover {
+    background-color: #A78CC7;
+    color: #FFFFFF;
+
+    /* Léger agrandissement */
+    transform: scale(1.05);
+}
+
+/* Effet lorsque l'utilisateur clique */
+.langues button:active {
+    transform: scale(0.95);
+}
+
+/* Accessibilité pour la navigation au clavier */
+.langues button:focus-visible {
+    outline: 2px solid #2A1A3A;
+    outline-offset: 3px;
 }
 
 
