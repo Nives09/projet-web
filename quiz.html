@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation aux écrans mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Quiz - TrouveTaDanse</title>
+
+    <!-- Lien vers la feuille de style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- En-tête du site identique aux autres pages -->
+    <header class="header">
+
+        <!-- Logo principal du site -->
+        <div class="logo">
+            <span class="logo-icone"></span>
+            <img src="img/logo.png" alt="Trouve ta danse" class="logo">
+        </div>
+
+        <!-- Sélecteur de langue -->
+        <div class="langues">
+            <button type="button" class="langue-active" id="btn-fr">FR</button>
+            <button type="button" id="btn-en">EN</button>
+        </div>
+
+    </header>
+
+    <!-- Conteneur principal -->
+    <div class="page">
+
+        <!-- Menu latéral rétractable -->
+        <aside class="menu">
+
+            <!-- Bouton pour ouvrir et fermer le menu -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Réduire le menu"
+                aria-expanded="true"
+                aria-controls="menu-navigation">
+                ☰
+            </button>
+
+            <!-- Titre du menu -->
+            <h2>Menu</h2>
+
+            <!-- Navigation principale reliée aux pages du site -->
+            <nav id="menu-navigation">
+                <ul>
+                    <!-- Lien vers la page d'accueil -->
+                    <li><a href="index.html">Accueil</a></li>
+                    <!-- Lien vers les danses académiques -->
+                    <li><a href="danses_academiques.html">Danses académiques</a></li>
+                    <!-- Lien vers les danses urbaines -->
+                    <li><a href="danses_urbaines.html">Danses urbaines</a></li>
+                    <!-- Lien vers les danses de couples -->
+                    <li><a href="danses_de_couples.html">Danses de couples</a></li>
+                    <!-- Page active dans le menu -->
+                    <li><a href="quiz.html" class="lien-actif" aria-current="page">Quiz</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Contenu principal de la page Quiz -->
+        <main class="contenu">
+
+            <!-- Titre principal issu de la maquette -->
+            <h1>Quel est le style de danse qui te correspond ?</h1>
+
+            <!-- Formulaire / zone interactive du quiz -->
+            <form class="quiz-formulaire" id="quiz-form" novalidate>
+
+                <!-- Question 1 -->
+                <fieldset class="quiz-question" data-question="1">
+                    <legend>1. Quelle ambiance musical préfères-tu pour danser ?</legend>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-option" data-question="1" data-value="academique">
+                            Douce, classique ou contemporaine
+                        </button>
+                        <button type="button" class="quiz-option" data-question="1" data-value="urbaine">
+                            Rythmée, percussive ou urbaine
+                        </button>
+                        <button type="button" class="quiz-option" data-question="1" data-value="couple">
+                            Chaleureuse, entraînante ou passionnée
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Question 2 -->
+                <fieldset class="quiz-question" data-question="2">
+                    <legend>2. Comment aimes-tu bouger sur la piste ?</legend>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-option" data-question="2" data-value="academique">
+                            Avec précision, posture et fluidité
+                        </button>
+                        <button type="button" class="quiz-option" data-question="2" data-value="urbaine">
+                            Avec énergie, liberté et groove
+                        </button>
+                        <button type="button" class="quiz-option" data-question="2" data-value="couple">
+                            En interaction et à l'écoute d'un partenaire
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Question 3 -->
+                <fieldset class="quiz-question" data-question="3">
+                    <legend>3. Qu'est-ce qui t'attire le plus en apprenant une danse ?</legend>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-option" data-question="3" data-value="academique">
+                            La technique et l'expression artistique
+                        </button>
+                        <button type="button" class="quiz-option" data-question="3" data-value="urbaine">
+                            Le style personnel et l'improvisation
+                        </button>
+                        <button type="button" class="quiz-option" data-question="3" data-value="couple">
+                            Le partage, le rythme et la connexion
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Bouton principal de validation -->
+                <div class="quiz-actions">
+                    <button type="button" class="btn-resultat" id="btn-resultat">
+                        Voir mon style recommandé
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- Zone d'affichage du message ou du style recommandé -->
+            <section class="quiz-resultat" id="quiz-resultat" aria-live="polite"></section>
+
+        </main>
+
+    </div>
+
+    <!-- Pied de page identique aux autres pages -->
+    <footer class="footer">
+
+        <p>Création : Nives Felappi</p>
+        <p>Sources et médias : à compléter</p>
+
+    </footer>
+
+    <!-- Script commun chargé de manière différée -->
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
