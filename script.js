@@ -47,10 +47,44 @@ const offreVip = document.getElementById("offre-vip");
 const accepterOffre = document.getElementById("accepter-offre");
 const refuserOffre = document.getElementById("refuser-offre");
 
-// Fermer la fenêtre si l'utilisateur accepte
+// Afficher BRUHHH en plein écran lorsque l'utilisateur accepte
 if (accepterOffre && offreVip) {
     accepterOffre.addEventListener("click", function () {
-        offreVip.style.display = "none";
+
+        // Remplace le contenu du site par un message géant
+        document.body.innerHTML = `
+            <div class="ecran-bruh">
+                <h1>BRUH.</h1>
+            </div>
+        `;
+
+        // Ajoute les styles du message plein écran
+        const styleBruh = document.createElement("style");
+
+        styleBruh.textContent = `
+            .ecran-bruh {
+                position: fixed;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                background-color: #1b102b;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                z-index: 9999;
+            }
+
+            .ecran-bruh h1 {
+                color: white;
+                font-family: Arial, sans-serif;
+                font-size: clamp(50px, 12vw, 180px);
+                text-align: center;
+            }
+        `;
+
+        // Applique les styles à la page
+        document.head.appendChild(styleBruh);
+
     });
 }
 
