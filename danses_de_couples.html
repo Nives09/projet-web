@@ -1,131 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
-    <!-- Character encoding -->
+    <!-- Encodage des caractères -->
     <meta charset="UTF-8">
 
-    <!-- Responsive mobile layout -->
+    <!-- Adaptation aux écrans mobiles -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Page title shown in browser tab -->
-    <title>Urban Dances - TrouveTaDanse</title>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Danses de couples - TrouveTaDanse</title>
 
-    <!-- Link to shared stylesheet -->
+    <!-- Lien vers la feuille de style -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Site header matching the other English pages -->
+    <!-- En-tête du site identique aux autres pages -->
     <header class="header">
 
-        <!-- Main site logo -->
+        <!-- Logo principal du site -->
         <div class="logo">
             <span class="logo-icone"></span>
-            <img src="img/logo.png" alt="Find your dance" class="logo">
+            <img src="img/logo.png" alt="Trouve ta danse" class="logo">
         </div>
 
-        <!-- Language switcher with EN highlighted -->
+        <!-- Sélecteur de langue -->
         <div class="langues">
-            <button type="button" id="btn-fr">FR</button>
-            <button type="button" class="langue-active" id="btn-en">EN</button>
+            <button type="button" class="langue-active" id="btn-fr">FR</button>
+            <button type="button" id="btn-en">EN</button>
         </div>
 
     </header>
 
-    <!-- Main page container -->
+    <!-- Conteneur principal -->
     <div class="page">
 
-        <!-- Collapsible side menu -->
+        <!-- Menu latéral rétractable -->
         <aside class="menu">
 
-            <!-- Button to open and close the menu -->
+            <!-- Bouton pour ouvrir et fermer le menu -->
             <button
                 type="button"
                 class="menu-toggle"
                 id="menu-toggle"
-                aria-label="Collapse menu"
+                aria-label="Réduire le menu"
                 aria-expanded="true"
                 aria-controls="menu-navigation">
                 ☰
             </button>
 
-            <!-- Menu heading -->
+            <!-- Titre du menu -->
             <h2>Menu</h2>
 
-            <!-- Main site navigation in English -->
+            <!-- Navigation principale reliée aux pages du site -->
             <nav id="menu-navigation">
                 <ul>
-                    <!-- Link back to English homepage -->
-                    <li><a href="index-en.html">Home</a></li>
-                    <!-- Link to English academic dances page -->
-                    <li><a href="danses_academiques-en.html">Academic dances</a></li>
-                    <!-- Active page in the menu -->
-                    <li><a href="danses_urbaines-en.html" class="lien-actif" aria-current="page">Urban dances</a></li>
-                    <!-- Upcoming pages -->
-                    <li><a href="danses_de_couples.html">Danses de couples</a></li>
+                    <!-- Lien vers la page d'accueil -->
+                    <li><a href="index.html">Accueil</a></li>
+                    <!-- Lien vers les danses académiques -->
+                    <li><a href="danses_academiques.html">Danses académiques</a></li>
+                    <!-- Lien vers les danses urbaines -->
+                    <li><a href="danses_urbaines.html">Danses urbaines</a></li>
+                    <!-- Page active dans le menu -->
+                    <li><a href="danses_de_couples.html" class="lien-actif" aria-current="page">Danses de couples</a></li>
+                    <!-- Lien de la page à venir -->
                     <li><a href="#">Quiz</a></li>
                 </ul>
             </nav>
 
         </aside>
 
-        <!-- Main content for Urban Dances -->
+        <!-- Contenu principal de la page Danses de couples -->
         <main class="contenu">
 
-            <!-- Main page heading -->
-            <h1>Urban dances</h1>
+            <!-- Titre principal de la page -->
+            <h1>Danses de couples</h1>
 
-            <!-- Grid holding the two urban dance bubbles -->
-            <div class="cartes-urbaines">
+            <!-- Grille regroupant les deux styles de danse comme dans danses_academiques.html -->
+            <div class="cartes-danses">
 
-                <!-- Bubble dedicated to Hip-Hop with image and audio player -->
-                <article class="carte-urbaine" id="danse-hip-hop">
+                <!-- Carte dédiée à la salsa -->
+                <article class="carte-danse" id="danse-salsa">
 
-                    <!-- Style heading -->
-                    <h2>Hip-Hop</h2>
+                    <!-- Titre du style -->
+                    <h2>Salsa</h2>
 
-                    <!-- Introductory description for beginners and curious readers -->
+                    <!-- Texte descriptif pour débutants et curieux -->
                     <p>
-                        A dynamic and expressive style that plays with groove,
-                        musical rhythm, and high-energy movement.
+                        Un style entraînant et expressif basé sur le rythme,
+                        la connexion à deux et des tours fluides et joyeux.
                     </p>
 
-                    <!-- Image illustrating Hip-Hop -->
-                    <div class="media-urbaine">
-                        <img src="img/hip-hop.jpg" alt="Dancer performing a hip-hop move">
+                    <!-- Image illustrant la salsa -->
+                    <div class="media-danse">
+                        <img src="img/salsa.jpg" alt="Couple dansant la salsa">
                     </div>
 
-                    <!-- Audio player inside the Hip-Hop bubble -->
+                    <!-- Lecteur audio associé à la salsa -->
                     <audio controls preload="metadata">
-                        <source src="audio/hip-hop.mp3" type="audio/mpeg">
-                        Your browser does not support audio playback.
+                        <source src="audio/salsa.mp3" type="audio/mpeg">
+                        Votre navigateur ne supporte pas la lecture audio.
                     </audio>
 
                 </article>
 
-                <!-- Bubble dedicated to Break dance with image and audio player -->
-                <article class="carte-urbaine" id="danse-breakdance">
+                <!-- Carte dédiée au tango -->
+                <article class="carte-danse" id="danse-tango">
 
-                    <!-- Style heading -->
-                    <h2>Break dance</h2>
+                    <!-- Titre du style -->
+                    <h2>Tango</h2>
 
-                    <!-- Introductory description for beginners and curious readers -->
+                    <!-- Texte descriptif pour débutants et curieux -->
                     <p>
-                        An acrobatic and creative style blending footwork,
-                        floor moves, balances, and freezes.
+                        Un style intense, élégant et précis qui privilégie
+                        l'écoute mutuelle, la posture et les déplacements maîtrisés.
                     </p>
 
-                    <!-- Image illustrating Break dance -->
-                    <div class="media-urbaine">
-                        <img src="img/breakdance.jpg" alt="Dancer performing a break dance floor move">
+                    <!-- Image illustrant le tango -->
+                    <div class="media-danse">
+                        <img src="img/tango.jpg" alt="Couple dansant le tango">
                     </div>
 
-                    <!-- Audio player inside the Break dance bubble -->
+                    <!-- Lecteur audio associé au tango -->
                     <audio controls preload="metadata">
-                        <source src="audio/breakdance.mp3" type="audio/mpeg">
-                        Your browser does not support audio playback.
+                        <source src="audio/tango.mp3" type="audio/mpeg">
+                        Votre navigateur ne supporte pas la lecture audio.
                     </audio>
 
                 </article>
@@ -136,15 +137,15 @@
 
     </div>
 
-    <!-- Footer matching the English layout -->
+    <!-- Pied de page identique aux autres pages -->
     <footer class="footer">
 
-        <p>Created by: Nives Felappi</p>
-        <p>Sources and media: to be completed</p>
+        <p>Création : Nives Felappi</p>
+        <p>Sources et médias : à compléter</p>
 
     </footer>
 
-    <!-- Shared script loaded with defer -->
+    <!-- Script commun chargé de manière différée -->
     <script src="script.js" defer></script>
 
 </body>
