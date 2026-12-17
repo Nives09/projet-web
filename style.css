@@ -247,50 +247,22 @@ img.logo,
     margin-bottom: 10px;
 }
 
-/* =========================
-   BOUTONS DU MENU ARRONDIS
-========================= */
-
-/* Apparence des liens du menu */
 .menu a {
     display: block;
 
-    padding: 12px 18px;
+    padding: 12px;
 
-    /* Texte */
     text-decoration: none;
     color: #2A1A3A;
 
-    /* Fond et bordure violette */
-    background-color: #E9E2F2;
     border: 1px solid #A78CC7;
-
-    /* Coins arrondis */
-    border-radius: 20px;
-
-    /* Animation douce */
-    transition: background-color 0.3s ease,
-                transform 0.3s ease,
-                box-shadow 0.3s ease;
+    background-color: #E9E2F2;
 }
 
 /* Effet au passage de la souris */
 .menu a:hover {
     background-color: #A78CC7;
-
-    /* Léger déplacement vers la droite */
-    transform: translateX(4px);
-
-    /* Ombre discrète */
-    box-shadow: 0 4px 10px rgba(42, 26, 58, 0.15);
 }
-
-/* Accessibilité au clavier */
-.menu a:focus-visible {
-    outline: 2px solid #6E4B8B;
-    outline-offset: 3px;
-}
-
 
 
 /* =========================
@@ -821,5 +793,60 @@ img.logo,
         width: 100%;
         text-align: center;
         overflow-wrap: break-word;
+    }
+}
+
+
+/* =========================
+   ANIMATION DES CONFETTIS
+========================= */
+
+/* Apparence des confettis */
+.confetti {
+    position: fixed;
+
+    /* Les confettis commencent au-dessus de l'écran */
+    top: -20px;
+
+    /* Les confettis apparaissent devant le site */
+    z-index: 9999;
+
+    /* Empêche les confettis de bloquer les clics */
+    pointer-events: none;
+
+    /* Animation de chute */
+    animation-name: chuteConfetti;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+
+    /* Forme légèrement arrondie */
+    border-radius: 2px;
+}
+
+/* Animation de la chute */
+@keyframes chuteConfetti {
+
+    /* Début : en haut de l'écran */
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    /* Milieu : les confettis tournent */
+    50% {
+        opacity: 1;
+    }
+
+    /* Fin : en bas de l'écran */
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* Respecte les préférences de réduction des animations */
+@media (prefers-reduced-motion: reduce) {
+    .confetti {
+        animation-duration: 0.01ms !important;
     }
 }

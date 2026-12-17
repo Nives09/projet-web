@@ -127,6 +127,65 @@ if (boutonMenu && menu) {
     });
 }
 
+/* =========================
+   ANIMATION DES CONFETTIS VIOLETS
+========================= */
+
+// Fonction qui crée une pluie de confettis
+function lancerConfettis() {
+
+    // Supprime les anciens confettis si l'animation est relancée
+    document.querySelectorAll(".confetti").forEach((confetti) => {
+        confetti.remove();
+    });
+
+    // Différentes nuances de violet
+    const couleurs = [
+        "#6E4B8B",
+        "#A78CC7",
+        "#D7C8EC",
+        "#9B59B6",
+        "#C084FC",
+        "#7B2CBF"
+    ];
+
+    // Création de 100 confettis
+    for (let i = 0; i < 100; i++) {
+
+        // Création d'un confetti
+        const confetti = document.createElement("div");
+
+        // Ajout de la classe CSS
+        confetti.classList.add("confetti");
+
+        // Position horizontale aléatoire
+        confetti.style.left = Math.random() * 100 + "vw";
+
+        // Couleur violette aléatoire
+        confetti.style.backgroundColor =
+            couleurs[Math.floor(Math.random() * couleurs.length)];
+
+        // Taille aléatoire
+        confetti.style.width = (5 + Math.random() * 8) + "px";
+        confetti.style.height = (8 + Math.random() * 10) + "px";
+
+        // Durée de chute aléatoire
+        confetti.style.animationDuration =
+            (2.5 + Math.random() * 1.5) + "s";
+
+        // Petit décalage pour une chute naturelle
+        confetti.style.animationDelay =
+            (Math.random() * 0.5) + "s";
+
+        // Ajoute le confetti à la page
+        document.body.appendChild(confetti);
+
+        // Supprime le confetti après l'animation
+        setTimeout(() => {
+            confetti.remove();
+        }, 4500);
+    }
+}
 
 /* =========================
    LOGIQUE DE LA PAGE QUIZ
@@ -276,11 +335,15 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
-        // Affiche le style recommandé dans la langue active
+                // Affiche le style recommandé dans la langue active
         const resultat = traductions.recommandations[styleGagnant];
+
         zoneResultat.innerHTML = `
             <h2>${traductions.prefixeResultat}${resultat.titre}</h2>
             <p>${resultat.texte}</p>
         `;
+
+        // Lance les confettis lorsque le résultat apparaît
+        lancerConfettis();
     });
 });
