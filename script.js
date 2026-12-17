@@ -255,8 +255,8 @@ document.addEventListener("DOMContentLoaded", () => {
         ) {
             // Affiche un message humoristique selon la langue
             const messageDrole = langueActive === "fr"
-                ? "Mais décide-toi à la fin ?!"
-                : "Come on, make up your mind ?!";
+                ? "Mais décide-toi à la fin !"
+                : "Come on, make up your mind !";
 
             // Affiche le message dans la zone de résultat
             zoneResultat.textContent = messageDrole;
