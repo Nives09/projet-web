@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding for special characters -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive layout for mobile and desktop screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title displayed in the browser tab -->
+    <title>Quiz - TrouveTaDanse</title>
+
+    <!-- Link to the shared stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Site header matching the other pages -->
+    <header class="header">
+
+        <!-- Main site logo -->
+        <div class="logo">
+            <span class="logo-icone"></span>
+            <img src="img/logo.png" alt="Trouve ta danse" class="logo">
+        </div>
+
+        <!-- Language selector -->
+        <div class="langues">
+            <button type="button" id="btn-fr">FR</button>
+            <button type="button" class="langue-active" id="btn-en">EN</button>
+        </div>
+
+    </header>
+
+    <!-- Main container -->
+    <div class="page">
+
+        <!-- Collapsible sidebar menu -->
+        <aside class="menu">
+
+            <!-- Button to collapse or expand the menu -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Collapse menu"
+                aria-expanded="true"
+                aria-controls="menu-navigation">
+                ☰
+            </button>
+
+            <!-- Menu heading -->
+            <h2>Menu</h2>
+
+            <!-- Main navigation links -->
+            <nav id="menu-navigation">
+                <ul>
+                    <!-- Link to the English home page -->
+                    <li><a href="index-en.html">Home</a></li>
+                    <!-- Link to academic dances -->
+                    <li><a href="danses_academiques-en.html">Academic dances</a></li>
+                    <!-- Link to urban dances -->
+                    <li><a href="danses_urbaines-en.html">Urban dances</a></li>
+                    <!-- Link to partner dances -->
+                    <li><a href="danses_de_couples-en.html">Partner dances</a></li>
+                    <!-- Active page in the menu -->
+                    <li><a href="quiz-en.html" class="lien-actif" aria-current="page">Quiz</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Main content of the Quiz page -->
+        <main class="contenu">
+
+            <!-- Main page heading -->
+            <h1>Which dance style suits you best?</h1>
+
+            <!-- Interactive quiz form -->
+            <form class="quiz-formulaire" id="quiz-form" novalidate>
+
+                <!-- Question 1 -->
+                <fieldset class="quiz-question" data-question="1">
+                    <legend>1. What kind of music atmosphere do you prefer for dancing?</legend>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-option" data-question="1" data-value="academique">
+                            Soft, classical, or contemporary
+                        </button>
+                        <button type="button" class="quiz-option" data-question="1" data-value="urbaine">
+                            Rhythmic, percussive, or urban
+                        </button>
+                        <button type="button" class="quiz-option" data-question="1" data-value="couple">
+                            Warm, upbeat, or passionate
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Question 2 -->
+                <fieldset class="quiz-question" data-question="2">
+                    <legend>2. How do you like to move on the dance floor?</legend>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-option" data-question="2" data-value="academique">
+                            With precision, posture, and fluidity
+                        </button>
+                        <button type="button" class="quiz-option" data-question="2" data-value="urbaine">
+                            With energy, freedom, and groove
+                        </button>
+                        <button type="button" class="quiz-option" data-question="2" data-value="couple">
+                            In interaction and attuned to a partner
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Question 3 -->
+                <fieldset class="quiz-question" data-question="3">
+                    <legend>3. What attracts you most when learning a dance?</legend>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-option" data-question="3" data-value="academique">
+                            Technique and artistic expression
+                        </button>
+                        <button type="button" class="quiz-option" data-question="3" data-value="urbaine">
+                            Personal style and improvisation
+                        </button>
+                        <button type="button" class="quiz-option" data-question="3" data-value="couple">
+                            Sharing, rhythm, and connection
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- Main submit button -->
+                <div class="quiz-actions">
+                    <button type="button" class="btn-resultat" id="btn-resultat">
+                        See my recommended style
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- Area displaying the validation message or recommended style -->
+            <section class="quiz-resultat" id="quiz-resultat" aria-live="polite"></section>
+
+        </main>
+
+    </div>
+
+    <!-- Site footer matching the other pages -->
+    <footer class="footer">
+
+        <p>Created by: Nives Felappi</p>
+        <p>Sources and media: to be completed</p>
+
+    </footer>
+
+    <!-- Shared script loaded deferred -->
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
