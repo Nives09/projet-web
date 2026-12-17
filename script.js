@@ -93,3 +93,105 @@ if (boutonMenu && menu) {
     });
 }
 
+
+/* =========================
+   LOGIQUE DE LA PAGE QUIZ
+========================= */
+
+// On attend que le document HTML soit entièrement chargé
+document.addEventListener("DOMContentLoaded", () => {
+    // Récupération des éléments spécifiques à la page quiz
+    const formulaireQuiz = document.getElementById("quiz-form");
+    const boutonsOption = document.querySelectorAll(".quiz-option");
+    const boutonResultat = document.getElementById("btn-resultat");
+    const zoneResultat = document.getElementById("quiz-resultat");
+
+    // Si on n'est pas sur la page quiz, on n'exécute pas ce code
+    if (!formulaireQuiz || !boutonResultat || !zoneResultat) {
+        return;
+    }
+
+    // Objet qui enregistre la réponse choisie pour chaque question (1, 2, 3)
+    const reponsesChoisies = {
+        1: null,
+        2: null,
+        3: null
+    };
+
+    // Descriptions des styles recommandés selon le profil dominant
+    const recommandations = {
+        academique: {
+            titre: "Danses académiques (Classique / Contemporain)",
+            texte: "Tu sembles apprécier la précision, l'expression artistique et le travail du mouvement en profondeur. Découvre la page Danses académiques pour explorer le classique et le contemporain."
+        },
+        urbaine: {
+            titre: "Danses urbaines (Hip-Hop / Break dance)",
+            texte: "Tu recherches l'énergie, le rythme marqué et la liberté d'expression sur la musique. Découvre la page Danses urbaines pour en savoir plus sur le hip-hop et le break dance."
+        },
+        couple: {
+            titre: "Danses de couples (Salsa / Tango)",
+            texte: "Tu aimes le partage, la musicalité et l'échange avec un partenaire. Découvre la page Danses de couples pour explorer la salsa et le tango."
+        }
+    };
+
+    // Gestion du clic sur une proposition : sélectionne visuellement et enregistre le choix
+    boutonsOption.forEach((bouton) => {
+        bouton.addEventListener("click", () => {
+            const numeroQuestion = bouton.dataset.question;
+            const valeurChoisie = bouton.dataset.value;
+
+            // Retire la classe "selectionnee" uniquement sur les propositions de cette question
+            const optionsDeLaQuestion = document.querySelectorAll(
+                `.quiz-option[data-question="${numeroQuestion}"]`
+            );
+            optionsDeLaQuestion.forEach((opt) => opt.classList.remove("selectionnee"));
+
+            // Ajoute la classe "selectionnee" sur le bouton cliqué et enregistre le choix
+            bouton.classList.add("selectionnee");
+            reponsesChoisies[numeroQuestion] = valeurChoisie;
+        });
+    });
+
+    // Gestion du clic sur "Voir mon style recommandé"
+    boutonResultat.addEventListener("click", () => {
+        // Vérifie que les 3 questions ont bien reçu une réponse
+        const questionsNonRemplies = Object.keys(reponsesChoisies).filter(
+            (num) => reponsesChoisies[num] === null
+        );
+
+        if (questionsNonRemplies.length > 0) {
+            zoneResultat.innerHTML =
+                "<p>Merci de répondre aux 3 questions avant de voir ton style recommandé.</p>";
+            return;
+        }
+
+        // Comptage des points pour chaque catégorie de danse
+        const scores = {
+            academique: 0,
+            urbaine: 0,
+            couple: 0
+        };
+
+        Object.values(reponsesChoisies).forEach((valeur) => {
+            scores[valeur] += 1;
+        });
+
+        // Détermine la catégorie avec le score le plus élevé
+        let styleGagnant = "academique";
+        let scoreMax = -1;
+
+        Object.entries(scores).forEach(([style, score]) => {
+            if (score > scoreMax) {
+                scoreMax = score;
+                styleGagnant = style;
+            }
+        });
+
+        // Affiche le style recommandé dans la zone dédiée
+        const resultat = recommandations[styleGagnant];
+        zoneResultat.innerHTML = `
+            <h2>Style recommandé : ${resultat.titre}</h2>
+            <p>${resultat.texte}</p>
+        `;
+    });
+});
