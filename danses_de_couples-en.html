@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding for special characters -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive layout for mobile and desktop screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title displayed in the browser tab -->
+    <title>Partner Dances - TrouveTaDanse</title>
+
+    <!-- Link to the shared stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Site header matching the other pages -->
+    <header class="header">
+
+        <!-- Main site logo -->
+        <div class="logo">
+            <span class="logo-icone"></span>
+            <img src="img/logo.png" alt="Trouve ta danse" class="logo">
+        </div>
+
+        <!-- Language selector -->
+        <div class="langues">
+            <button type="button" id="btn-fr">FR</button>
+            <button type="button" class="langue-active" id="btn-en">EN</button>
+        </div>
+
+    </header>
+
+    <!-- Main container -->
+    <div class="page">
+
+        <!-- Collapsible sidebar menu -->
+        <aside class="menu">
+
+            <!-- Button to collapse or expand the menu -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Collapse menu"
+                aria-expanded="true"
+                aria-controls="menu-navigation">
+                ☰
+            </button>
+
+            <!-- Menu heading -->
+            <h2>Menu</h2>
+
+            <!-- Main navigation links -->
+            <nav id="menu-navigation">
+                <ul>
+                    <!-- Link to the English home page -->
+                    <li><a href="index-en.html">Home</a></li>
+                    <!-- Link to academic dances -->
+                    <li><a href="danses_academiques-en.html">Academic dances</a></li>
+                    <!-- Link to urban dances -->
+                    <li><a href="danses_urbaines-en.html">Urban dances</a></li>
+                    <!-- Active page in the menu -->
+                    <li><a href="danses_de_couples-en.html" class="lien-actif" aria-current="page">Partner dances</a></li>
+                    <!-- Link to the quiz page -->
+                    <li><a href="quiz-en.html">Quiz</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Main content of the Partner Dances page -->
+        <main class="contenu">
+
+            <!-- Main page heading -->
+            <h1>Partner dances</h1>
+
+            <!-- Grid grouping the two dance styles like danses_academiques.html -->
+            <div class="cartes-danses">
+
+                <!-- Card for Salsa -->
+                <article class="carte-danse" id="danse-salsa">
+
+                    <!-- Style title -->
+                    <h2>Salsa</h2>
+
+                    <!-- Introductory description for beginners and curious readers -->
+                    <p>
+                        An upbeat, expressive style built on rhythm,
+                        partner connection, and smooth, joyful turns.
+                    </p>
+
+                    <!-- Image illustrating Salsa -->
+                    <div class="media-danse">
+                        <img src="img/salsa.jpg" alt="Couple dancing salsa">
+                    </div>
+
+                    <!-- Audio player for Salsa -->
+                    <audio controls preload="metadata">
+                        <source src="audio/salsa.mp3" type="audio/mpeg">
+                        Your browser does not support audio playback.
+                    </audio>
+
+                </article>
+
+                <!-- Card for Tango -->
+                <article class="carte-danse" id="danse-tango">
+
+                    <!-- Style title -->
+                    <h2>Tango</h2>
+
+                    <!-- Introductory description for beginners and curious readers -->
+                    <p>
+                        An intense, elegant, and precise style that emphasizes
+                        mutual listening, posture, and controlled movement.
+                    </p>
+
+                    <!-- Image illustrating Tango -->
+                    <div class="media-danse">
+                        <img src="img/tango.jpg" alt="Couple dancing tango">
+                    </div>
+
+                    <!-- Audio player for Tango -->
+                    <audio controls preload="metadata">
+                        <source src="audio/tango.mp3" type="audio/mpeg">
+                        Your browser does not support audio playback.
+                    </audio>
+
+                </article>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Site footer matching the other pages -->
+    <footer class="footer">
+
+        <p>Created by: Nives Felappi</p>
+        <p>Sources and media: to be completed</p>
+
+    </footer>
+
+    <!-- Shared script loaded deferred -->
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
