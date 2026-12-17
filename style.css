@@ -237,15 +237,34 @@ img.logo,
    INTRODUCTION
 ========================= */
 
+/* =========================
+   INTRODUCTION
+========================= */
+
+/* Encadré violet du texte de présentation */
 .introduction {
     text-align: center;
     margin-bottom: 40px;
+
+    /* Fond violet légèrement plus foncé */
+    background-color: #D7C8EC;
+
+    /* Bordure violette */
+    border: 2px solid #A78CC7;
+
+    /* Coins arrondis */
+    border-radius: 24px;
+
+    /* Espacement intérieur */
+    padding: 30px 25px;
 }
 
+/* Texte de présentation */
 .introduction p {
     font-size: 1.4rem;
+    line-height: 1.6;
+    color: #2A1A3A;
 }
-
 
 /* =========================
    SECTION VIDÉO
