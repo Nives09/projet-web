@@ -247,22 +247,50 @@ img.logo,
     margin-bottom: 10px;
 }
 
+/* =========================
+   BOUTONS DU MENU ARRONDIS
+========================= */
+
+/* Apparence des liens du menu */
 .menu a {
     display: block;
 
-    padding: 12px;
+    padding: 12px 18px;
 
+    /* Texte */
     text-decoration: none;
     color: #2A1A3A;
 
-    border: 1px solid #A78CC7;
+    /* Fond et bordure violette */
     background-color: #E9E2F2;
+    border: 1px solid #A78CC7;
+
+    /* Coins arrondis */
+    border-radius: 20px;
+
+    /* Animation douce */
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 /* Effet au passage de la souris */
 .menu a:hover {
     background-color: #A78CC7;
+
+    /* Léger déplacement vers la droite */
+    transform: translateX(4px);
+
+    /* Ombre discrète */
+    box-shadow: 0 4px 10px rgba(42, 26, 58, 0.15);
 }
+
+/* Accessibilité au clavier */
+.menu a:focus-visible {
+    outline: 2px solid #6E4B8B;
+    outline-offset: 3px;
+}
+
 
 
 /* =========================
