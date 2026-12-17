@@ -213,6 +213,24 @@ document.addEventListener("DOMContentLoaded", () => {
             scores[valeur] += 1;
         });
 
+                // Vérifie si les trois styles ont été choisis une fois chacun
+        if (
+            scores.academique === 1 &&
+            scores.urbaine === 1 &&
+            scores.couple === 1
+        ) {
+            // Affiche un message humoristique selon la langue
+            const messageDrole = langueActive === "fr"
+                ? "Mais décide-toi à la fin ?!"
+                : "Come on, make up your mind ?!";
+
+            // Affiche le message dans la zone de résultat
+            zoneResultat.textContent = messageDrole;
+
+            // Empêche l'affichage d'une recommandation classique
+            return;
+        }
+
         // Détermine la catégorie avec le score le plus élevé
         let styleGagnant = "academique";
         let scoreMax = -1;
